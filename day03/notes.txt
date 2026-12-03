@@ -1,0 +1,17 @@
+# part 1
+
+build the 2d representation
+
+find the first #, which will be our top-left corner
+
+now find the second # in the row
+- this is top right
+- we know the width, so we can check if they form a valid
+square
+- check if both bottom positions have a #
+
+if yes, res++
+
+then check the next # in the row
+
+care for bounds
