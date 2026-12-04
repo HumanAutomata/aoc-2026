@@ -15,3 +15,16 @@ if yes, res++
 then check the next # in the row
 
 care for bounds
+
+# part 2
+rotations...
+
+function for checking top right
+- has to be to the right of top left
+- same row or below it
+- can't be on the last row
+
+function for checking the bottom verteces
+- can still calc side length
+    - slight less trivial
+- update check_square to use check diagonal rects
