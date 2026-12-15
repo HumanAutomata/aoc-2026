@@ -7,6 +7,4 @@ in
         ps.numpy
       ]))
     ];
-
-    shellHook = ''fish'';
   }
